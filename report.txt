@@ -1,0 +1,6 @@
+Maths: 84.0
+Physics: 76.0
+Java: 91.0
+DBMS: 79.0
+OS: 72.0
+Total: 402.00 | %: 80.40 | Grade: A
